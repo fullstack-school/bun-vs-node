@@ -91,7 +91,8 @@ export async function seed(): Promise<{
 // #region endpoints
 // Three routes from the agent's API, from no work to all CPU:
 //   health  GET /health: one SELECT 1
-//   tasks   GET /projects/:id/tasks?status=todo: JWT verify, then three queries (user, project, tasks + count)
+//   tasks   GET /projects/:id/tasks?status=todo: JWT verify, then four queries (the user, the project,
+//           then the page of tasks and its count side by side)
 //   login   POST /auth/login: one SELECT, then a bcryptjs compare at cost 10 (pure JavaScript)
 export function endpoints(s: Awaited<ReturnType<typeof seed>>) {
   return {
