@@ -1,0 +1,7 @@
+{
+  "name": "bun-vs-node",
+  "title": "Bun vs Node: does your test suite pass on Bun?",
+  "article": "https://fullstack.school/bun-vs-node/",
+  "measured": { "on": "", "items": [] },
+  "tryInXano": false
+}

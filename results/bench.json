@@ -1,0 +1,208 @@
+{
+  "machine": {
+    "date": "2026-12-24T09:05:12.392Z",
+    "cpu": "AMD EPYC 7B13",
+    "vcpus": 6,
+    "kernel": "6.12.68+",
+    "node": "v24.23.0",
+    "bun": "1.5.0",
+    "postgres": "18.7",
+    "runner": "local",
+    "seconds": 2,
+    "rounds": 1
+  },
+  "summary": {
+    "node": {
+      "health@10": {
+        "rps": 10092,
+        "p99": 1
+      },
+      "health@50": {
+        "rps": 10480,
+        "p99": 5
+      },
+      "tasks@10": {
+        "rps": 1825,
+        "p99": 7
+      },
+      "tasks@50": {
+        "rps": 1833,
+        "p99": 29
+      },
+      "login@10": {
+        "rps": 13,
+        "p99": 1206
+      },
+      "login@50": {
+        "rps": 7,
+        "p99": 1820
+      },
+      "startMs": 160,
+      "idleMb": 70.2,
+      "peakMb": 110.4
+    },
+    "bun": {
+      "health@10": {
+        "rps": 16882,
+        "p99": 1
+      },
+      "health@50": {
+        "rps": 17496,
+        "p99": 4
+      },
+      "tasks@10": {
+        "rps": 2972,
+        "p99": 5
+      },
+      "tasks@50": {
+        "rps": 3006,
+        "p99": 22
+      },
+      "login@10": {
+        "rps": 11,
+        "p99": 1243
+      },
+      "login@50": {
+        "rps": 10,
+        "p99": 1881
+      },
+      "startMs": 118,
+      "idleMb": 47.9,
+      "peakMb": 130.6
+    }
+  },
+  "samples": [
+    {
+      "runtime": "node",
+      "round": 1,
+      "endpoint": "health",
+      "connections": 10,
+      "rps": 10092,
+      "p50": 0,
+      "p99": 1,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 1,
+      "endpoint": "health",
+      "connections": 50,
+      "rps": 10480,
+      "p50": 4,
+      "p99": 5,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 1,
+      "endpoint": "tasks",
+      "connections": 10,
+      "rps": 1825,
+      "p50": 5,
+      "p99": 7,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 1,
+      "endpoint": "tasks",
+      "connections": 50,
+      "rps": 1833,
+      "p50": 26,
+      "p99": 29,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 1,
+      "endpoint": "login",
+      "connections": 10,
+      "rps": 13,
+      "p50": 788,
+      "p99": 1206,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 1,
+      "endpoint": "login",
+      "connections": 50,
+      "rps": 7,
+      "p50": 862,
+      "p99": 1820,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 1,
+      "endpoint": "health",
+      "connections": 10,
+      "rps": 16882,
+      "p50": 0,
+      "p99": 1,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 1,
+      "endpoint": "health",
+      "connections": 50,
+      "rps": 17496,
+      "p50": 2,
+      "p99": 4,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 1,
+      "endpoint": "tasks",
+      "connections": 10,
+      "rps": 2972,
+      "p50": 3,
+      "p99": 5,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 1,
+      "endpoint": "tasks",
+      "connections": 50,
+      "rps": 3006,
+      "p50": 16,
+      "p99": 22,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 1,
+      "endpoint": "login",
+      "connections": 10,
+      "rps": 11,
+      "p50": 706,
+      "p99": 1243,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 1,
+      "endpoint": "login",
+      "connections": 50,
+      "rps": 10,
+      "p50": 1878,
+      "p99": 1881,
+      "errors": 0,
+      "non2xx": 0
+    }
+  ]
+}

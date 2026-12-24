@@ -1,0 +1,40 @@
+# The numbers the article quotes: every suite run each way, then the same server on Node and on Bun,
+# with Postgres 17 as a service container on the same GitHub-hosted runner.
+name: measure
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 2s --health-timeout 5s --health-retries 30
+    env:
+      DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      # #region measure
+      - name: Each suite, each way
+        run: npm run suites
+      - name: The same server on Node and on Bun
+        run: npm run bench
+      # #endregion
+      - name: Summary
+        run: node scripts/summary.ts >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results
+          path: results/
