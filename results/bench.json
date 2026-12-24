@@ -1,74 +1,122 @@
 {
   "machine": {
-    "date": "2026-12-24T09:05:12.392Z",
-    "cpu": "AMD EPYC 7B13",
-    "vcpus": 6,
-    "kernel": "6.12.68+",
-    "node": "v24.23.0",
+    "date": "2026-12-24T09:24:12.461Z",
+    "cpu": "Intel(R) Xeon(R) 6975P-C",
+    "vcpus": 4,
+    "kernel": "7.0.0-1018-aws",
+    "node": "v24.22.3",
     "bun": "1.5.0",
-    "postgres": "18.7",
-    "runner": "local",
-    "seconds": 2,
-    "rounds": 1
+    "postgres": "17.12 (Debian 17.12-1.pgdg13+1)",
+    "runner": "ubuntu24 20261129.29.1",
+    "seconds": 10,
+    "rounds": 3
   },
   "summary": {
     "node": {
+      "health@1": {
+        "rps": 7601,
+        "p99": 0
+      },
       "health@10": {
-        "rps": 10092,
+        "rps": 21569,
         "p99": 1
       },
       "health@50": {
-        "rps": 10480,
-        "p99": 5
+        "rps": 20532,
+        "p99": 3
       },
-      "tasks@10": {
-        "rps": 1825,
+      "health@100": {
+        "rps": 20366,
         "p99": 7
       },
+      "tasks@1": {
+        "rps": 1025,
+        "p99": 1
+      },
+      "tasks@10": {
+        "rps": 2314,
+        "p99": 6
+      },
       "tasks@50": {
-        "rps": 1833,
-        "p99": 29
+        "rps": 2314,
+        "p99": 28
+      },
+      "tasks@100": {
+        "rps": 2274,
+        "p99": 56
+      },
+      "login@1": {
+        "rps": 15,
+        "p99": 76
       },
       "login@10": {
-        "rps": 13,
-        "p99": 1206
+        "rps": 15,
+        "p99": 2583
       },
       "login@50": {
-        "rps": 7,
-        "p99": 1820
+        "rps": 14,
+        "p99": 8910
       },
-      "startMs": 160,
-      "idleMb": 70.2,
-      "peakMb": 110.4
+      "login@100": {
+        "rps": 8,
+        "p99": 9706
+      },
+      "startMs": 116,
+      "idleMb": 73,
+      "peakMb": 199.4
     },
     "bun": {
+      "health@1": {
+        "rps": 8966,
+        "p99": 0
+      },
       "health@10": {
-        "rps": 16882,
+        "rps": 30702,
         "p99": 1
       },
       "health@50": {
-        "rps": 17496,
-        "p99": 4
+        "rps": 30968,
+        "p99": 3
+      },
+      "health@100": {
+        "rps": 29976,
+        "p99": 6
+      },
+      "tasks@1": {
+        "rps": 1263,
+        "p99": 1
       },
       "tasks@10": {
-        "rps": 2972,
+        "rps": 3210,
         "p99": 5
       },
       "tasks@50": {
-        "rps": 3006,
+        "rps": 3148,
         "p99": 22
       },
+      "tasks@100": {
+        "rps": 3049,
+        "p99": 42
+      },
+      "login@1": {
+        "rps": 15,
+        "p99": 77
+      },
       "login@10": {
-        "rps": 11,
-        "p99": 1243
+        "rps": 16,
+        "p99": 1082
       },
       "login@50": {
-        "rps": 10,
-        "p99": 1881
+        "rps": 15,
+        "p99": 4118
       },
-      "startMs": 118,
-      "idleMb": 47.9,
-      "peakMb": 130.6
+      "login@100": {
+        "rps": 10,
+        "p99": 9409
+      },
+      "startMs": 88,
+      "idleMb": 52.8,
+      "peakMb": 120.9
     }
   },
   "samples": [
@@ -76,8 +124,19 @@
       "runtime": "node",
       "round": 1,
       "endpoint": "health",
+      "connections": 1,
+      "rps": 7601,
+      "p50": 0,
+      "p99": 0,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 1,
+      "endpoint": "health",
       "connections": 10,
-      "rps": 10092,
+      "rps": 21870,
       "p50": 0,
       "p99": 1,
       "errors": 0,
@@ -88,19 +147,19 @@
       "round": 1,
       "endpoint": "health",
       "connections": 50,
-      "rps": 10480,
-      "p50": 4,
-      "p99": 5,
+      "rps": 20956,
+      "p50": 2,
+      "p99": 3,
       "errors": 0,
       "non2xx": 0
     },
     {
       "runtime": "node",
       "round": 1,
-      "endpoint": "tasks",
-      "connections": 10,
-      "rps": 1825,
-      "p50": 5,
+      "endpoint": "health",
+      "connections": 100,
+      "rps": 20556,
+      "p50": 4,
       "p99": 7,
       "errors": 0,
       "non2xx": 0
@@ -109,10 +168,54 @@
       "runtime": "node",
       "round": 1,
       "endpoint": "tasks",
+      "connections": 1,
+      "rps": 1037,
+      "p50": 0,
+      "p99": 1,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 1,
+      "endpoint": "tasks",
+      "connections": 10,
+      "rps": 2363,
+      "p50": 4,
+      "p99": 6,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 1,
+      "endpoint": "tasks",
       "connections": 50,
-      "rps": 1833,
-      "p50": 26,
-      "p99": 29,
+      "rps": 2356,
+      "p50": 20,
+      "p99": 28,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 1,
+      "endpoint": "tasks",
+      "connections": 100,
+      "rps": 2356,
+      "p50": 41,
+      "p99": 53,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 1,
+      "endpoint": "login",
+      "connections": 1,
+      "rps": 15,
+      "p50": 64,
+      "p99": 73,
       "errors": 0,
       "non2xx": 0
     },
@@ -121,9 +224,9 @@
       "round": 1,
       "endpoint": "login",
       "connections": 10,
-      "rps": 13,
-      "p50": 788,
-      "p99": 1206,
+      "rps": 15,
+      "p50": 579,
+      "p99": 2583,
       "errors": 0,
       "non2xx": 0
     },
@@ -132,9 +235,31 @@
       "round": 1,
       "endpoint": "login",
       "connections": 50,
-      "rps": 7,
-      "p50": 862,
-      "p99": 1820,
+      "rps": 14,
+      "p50": 1097,
+      "p99": 8910,
+      "errors": 54,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 1,
+      "endpoint": "login",
+      "connections": 100,
+      "rps": 8,
+      "p50": 965,
+      "p99": 9239,
+      "errors": 164,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 1,
+      "endpoint": "health",
+      "connections": 1,
+      "rps": 8617,
+      "p50": 0,
+      "p99": 0,
       "errors": 0,
       "non2xx": 0
     },
@@ -143,7 +268,7 @@
       "round": 1,
       "endpoint": "health",
       "connections": 10,
-      "rps": 16882,
+      "rps": 30680,
       "p50": 0,
       "p99": 1,
       "errors": 0,
@@ -154,9 +279,31 @@
       "round": 1,
       "endpoint": "health",
       "connections": 50,
-      "rps": 17496,
-      "p50": 2,
-      "p99": 4,
+      "rps": 30968,
+      "p50": 1,
+      "p99": 3,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 1,
+      "endpoint": "health",
+      "connections": 100,
+      "rps": 29976,
+      "p50": 3,
+      "p99": 6,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 1,
+      "endpoint": "tasks",
+      "connections": 1,
+      "rps": 1263,
+      "p50": 0,
+      "p99": 1,
       "errors": 0,
       "non2xx": 0
     },
@@ -165,7 +312,7 @@
       "round": 1,
       "endpoint": "tasks",
       "connections": 10,
-      "rps": 2972,
+      "rps": 3210,
       "p50": 3,
       "p99": 5,
       "errors": 0,
@@ -176,9 +323,31 @@
       "round": 1,
       "endpoint": "tasks",
       "connections": 50,
-      "rps": 3006,
-      "p50": 16,
+      "rps": 3148,
+      "p50": 15,
       "p99": 22,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 1,
+      "endpoint": "tasks",
+      "connections": 100,
+      "rps": 3126,
+      "p50": 31,
+      "p99": 42,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 1,
+      "endpoint": "login",
+      "connections": 1,
+      "rps": 15,
+      "p50": 64,
+      "p99": 77,
       "errors": 0,
       "non2xx": 0
     },
@@ -187,9 +356,9 @@
       "round": 1,
       "endpoint": "login",
       "connections": 10,
-      "rps": 11,
-      "p50": 706,
-      "p99": 1243,
+      "rps": 16,
+      "p50": 637,
+      "p99": 1208,
       "errors": 0,
       "non2xx": 0
     },
@@ -198,9 +367,548 @@
       "round": 1,
       "endpoint": "login",
       "connections": 50,
+      "rps": 15,
+      "p50": 3182,
+      "p99": 4118,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 1,
+      "endpoint": "login",
+      "connections": 100,
       "rps": 10,
-      "p50": 1878,
-      "p99": 1881,
+      "p50": 6224,
+      "p99": 9414,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 2,
+      "endpoint": "health",
+      "connections": 1,
+      "rps": 8966,
+      "p50": 0,
+      "p99": 0,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 2,
+      "endpoint": "health",
+      "connections": 10,
+      "rps": 30702,
+      "p50": 0,
+      "p99": 1,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 2,
+      "endpoint": "health",
+      "connections": 50,
+      "rps": 30101,
+      "p50": 1,
+      "p99": 3,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 2,
+      "endpoint": "health",
+      "connections": 100,
+      "rps": 29611,
+      "p50": 3,
+      "p99": 6,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 2,
+      "endpoint": "tasks",
+      "connections": 1,
+      "rps": 1262,
+      "p50": 0,
+      "p99": 1,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 2,
+      "endpoint": "tasks",
+      "connections": 10,
+      "rps": 3141,
+      "p50": 3,
+      "p99": 5,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 2,
+      "endpoint": "tasks",
+      "connections": 50,
+      "rps": 3060,
+      "p50": 16,
+      "p99": 22,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 2,
+      "endpoint": "tasks",
+      "connections": 100,
+      "rps": 3031,
+      "p50": 32,
+      "p99": 43,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 2,
+      "endpoint": "login",
+      "connections": 1,
+      "rps": 15,
+      "p50": 64,
+      "p99": 76,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 2,
+      "endpoint": "login",
+      "connections": 10,
+      "rps": 16,
+      "p50": 638,
+      "p99": 893,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 2,
+      "endpoint": "login",
+      "connections": 50,
+      "rps": 14,
+      "p50": 3189,
+      "p99": 4318,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 2,
+      "endpoint": "login",
+      "connections": 100,
+      "rps": 11,
+      "p50": 6382,
+      "p99": 8993,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 2,
+      "endpoint": "health",
+      "connections": 1,
+      "rps": 7434,
+      "p50": 0,
+      "p99": 0,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 2,
+      "endpoint": "health",
+      "connections": 10,
+      "rps": 21541,
+      "p50": 0,
+      "p99": 1,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 2,
+      "endpoint": "health",
+      "connections": 50,
+      "rps": 20484,
+      "p50": 2,
+      "p99": 3,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 2,
+      "endpoint": "health",
+      "connections": 100,
+      "rps": 20366,
+      "p50": 4,
+      "p99": 7,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 2,
+      "endpoint": "tasks",
+      "connections": 1,
+      "rps": 1019,
+      "p50": 0,
+      "p99": 1,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 2,
+      "endpoint": "tasks",
+      "connections": 10,
+      "rps": 2313,
+      "p50": 4,
+      "p99": 6,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 2,
+      "endpoint": "tasks",
+      "connections": 50,
+      "rps": 2300,
+      "p50": 21,
+      "p99": 28,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 2,
+      "endpoint": "tasks",
+      "connections": 100,
+      "rps": 2263,
+      "p50": 43,
+      "p99": 56,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 2,
+      "endpoint": "login",
+      "connections": 1,
+      "rps": 15,
+      "p50": 65,
+      "p99": 77,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 2,
+      "endpoint": "login",
+      "connections": 10,
+      "rps": 16,
+      "p50": 577,
+      "p99": 3215,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 2,
+      "endpoint": "login",
+      "connections": 50,
+      "rps": 14,
+      "p50": 1155,
+      "p99": 9092,
+      "errors": 52,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 2,
+      "endpoint": "login",
+      "connections": 100,
+      "rps": 8,
+      "p50": 1156,
+      "p99": 9706,
+      "errors": 162,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 3,
+      "endpoint": "health",
+      "connections": 1,
+      "rps": 7699,
+      "p50": 0,
+      "p99": 0,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 3,
+      "endpoint": "health",
+      "connections": 10,
+      "rps": 21569,
+      "p50": 0,
+      "p99": 1,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 3,
+      "endpoint": "health",
+      "connections": 50,
+      "rps": 20532,
+      "p50": 2,
+      "p99": 3,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 3,
+      "endpoint": "health",
+      "connections": 100,
+      "rps": 20070,
+      "p50": 4,
+      "p99": 7,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 3,
+      "endpoint": "tasks",
+      "connections": 1,
+      "rps": 1025,
+      "p50": 0,
+      "p99": 1,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 3,
+      "endpoint": "tasks",
+      "connections": 10,
+      "rps": 2314,
+      "p50": 4,
+      "p99": 6,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 3,
+      "endpoint": "tasks",
+      "connections": 50,
+      "rps": 2314,
+      "p50": 21,
+      "p99": 27,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 3,
+      "endpoint": "tasks",
+      "connections": 100,
+      "rps": 2274,
+      "p50": 43,
+      "p99": 57,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 3,
+      "endpoint": "login",
+      "connections": 1,
+      "rps": 15,
+      "p50": 65,
+      "p99": 76,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 3,
+      "endpoint": "login",
+      "connections": 10,
+      "rps": 15,
+      "p50": 580,
+      "p99": 2459,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 3,
+      "endpoint": "login",
+      "connections": 50,
+      "rps": 14,
+      "p50": 1096,
+      "p99": 8833,
+      "errors": 50,
+      "non2xx": 0
+    },
+    {
+      "runtime": "node",
+      "round": 3,
+      "endpoint": "login",
+      "connections": 100,
+      "rps": 9,
+      "p50": 1022,
+      "p99": 9968,
+      "errors": 162,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 3,
+      "endpoint": "health",
+      "connections": 1,
+      "rps": 8998,
+      "p50": 0,
+      "p99": 0,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 3,
+      "endpoint": "health",
+      "connections": 10,
+      "rps": 31578,
+      "p50": 0,
+      "p99": 1,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 3,
+      "endpoint": "health",
+      "connections": 50,
+      "rps": 31612,
+      "p50": 1,
+      "p99": 3,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 3,
+      "endpoint": "health",
+      "connections": 100,
+      "rps": 30590,
+      "p50": 3,
+      "p99": 6,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 3,
+      "endpoint": "tasks",
+      "connections": 1,
+      "rps": 1277,
+      "p50": 0,
+      "p99": 1,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 3,
+      "endpoint": "tasks",
+      "connections": 10,
+      "rps": 3240,
+      "p50": 2,
+      "p99": 5,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 3,
+      "endpoint": "tasks",
+      "connections": 50,
+      "rps": 3170,
+      "p50": 15,
+      "p99": 21,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 3,
+      "endpoint": "tasks",
+      "connections": 100,
+      "rps": 3049,
+      "p50": 32,
+      "p99": 42,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 3,
+      "endpoint": "login",
+      "connections": 1,
+      "rps": 15,
+      "p50": 64,
+      "p99": 77,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 3,
+      "endpoint": "login",
+      "connections": 10,
+      "rps": 15,
+      "p50": 637,
+      "p99": 1082,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 3,
+      "endpoint": "login",
+      "connections": 50,
+      "rps": 15,
+      "p50": 3189,
+      "p99": 4089,
+      "errors": 0,
+      "non2xx": 0
+    },
+    {
+      "runtime": "bun",
+      "round": 3,
+      "endpoint": "login",
+      "connections": 100,
+      "rps": 10,
+      "p50": 6218,
+      "p99": 9409,
       "errors": 0,
       "non2xx": 0
     }

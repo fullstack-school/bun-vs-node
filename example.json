@@ -2,6 +2,23 @@
   "name": "bun-vs-node",
   "title": "Bun vs Node: does your test suite pass on Bun?",
   "article": "https://fullstack.school/bun-vs-node/",
-  "measured": { "on": "", "items": [] },
-  "tryInXano": false
+  "measured": {
+    "on": "24 Dec 2026 · GitHub ubuntu-24.04 (image 20261129.29.1), Intel Xeon 6975P-C, 4 vCPU · Node 24.22.3, Bun 1.5.0 · Postgres 17.12 service · apps by Claude Code 2.1.292, Opus 5.5",
+    "items": [
+      {
+        "value": "76 of 84",
+        "label": "tests failed under plain bun test in the first agent's suite (98 of 102 and 90 of 95 in the others), all from one ended pg pool; 0 under node --test"
+      },
+      {
+        "value": "1.36x",
+        "label": "Bun's requests per second over Node's on the Postgres-backed task list at 50 connections: 3,148 against 2,314"
+      },
+      {
+        "value": "12.1 s",
+        "label": "for the first suite under bun test --isolate, against 2.3 s with --no-env-file: .env set bcrypt cost 10 over the test's 4"
+      }
+    ]
+  },
+  "tryInXano": false,
+  "proves": "Three agent-built Express and Postgres suites run under Node and five ways under Bun, each failure traced, and the same server timed on both runtimes."
 }

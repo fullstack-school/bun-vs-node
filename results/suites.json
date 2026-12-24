@@ -6,7 +6,7 @@
     "tests": 84,
     "pass": 84,
     "fail": 0,
-    "seconds": 3.2,
+    "seconds": 2.4,
     "topError": null
   },
   {
@@ -16,7 +16,7 @@
     "tests": 84,
     "pass": 25,
     "fail": 59,
-    "seconds": 0.5,
+    "seconds": 0.3,
     "topError": "Error: Cannot use a pool after calling end on the pool"
   },
   {
@@ -34,9 +34,9 @@
     "way": "bun-test",
     "exit": 1,
     "tests": 84,
-    "pass": 9,
-    "fail": 75,
-    "seconds": 0.3,
+    "pass": 8,
+    "fail": 76,
+    "seconds": 0.2,
     "topError": "error: Cannot use a pool after calling end on the pool"
   },
   {
@@ -46,7 +46,7 @@
     "tests": 84,
     "pass": 84,
     "fail": 0,
-    "seconds": 14.7,
+    "seconds": 12.1,
     "topError": null
   },
   {
@@ -56,7 +56,127 @@
     "tests": 84,
     "pass": 84,
     "fail": 0,
-    "seconds": 3,
+    "seconds": 2.3,
+    "topError": null
+  },
+  {
+    "app": "run2",
+    "way": "node",
+    "exit": 0,
+    "tests": 102,
+    "pass": 102,
+    "fail": 0,
+    "seconds": 2.4,
+    "topError": null
+  },
+  {
+    "app": "run2",
+    "way": "node-one-process",
+    "exit": 1,
+    "tests": 102,
+    "pass": 30,
+    "fail": 72,
+    "seconds": 0.4,
+    "topError": "Error: Cannot use a pool after calling end on the pool"
+  },
+  {
+    "app": "run2",
+    "way": "bun-run",
+    "exit": 1,
+    "tests": 0,
+    "pass": 0,
+    "fail": 0,
+    "seconds": 0,
+    "topError": "error: Module not found 'test/**/*.test.js'"
+  },
+  {
+    "app": "run2",
+    "way": "bun-test",
+    "exit": 1,
+    "tests": 102,
+    "pass": 4,
+    "fail": 98,
+    "seconds": 0.2,
+    "topError": "error: Cannot use a pool after calling end on the pool"
+  },
+  {
+    "app": "run2",
+    "way": "bun-isolate",
+    "exit": 0,
+    "tests": 102,
+    "pass": 102,
+    "fail": 0,
+    "seconds": 2.4,
+    "topError": null
+  },
+  {
+    "app": "run2",
+    "way": "bun-isolate-no-env",
+    "exit": 0,
+    "tests": 102,
+    "pass": 102,
+    "fail": 0,
+    "seconds": 2.4,
+    "topError": null
+  },
+  {
+    "app": "run3",
+    "way": "node",
+    "exit": 0,
+    "tests": 95,
+    "pass": 95,
+    "fail": 0,
+    "seconds": 2,
+    "topError": null
+  },
+  {
+    "app": "run3",
+    "way": "node-one-process",
+    "exit": 1,
+    "tests": 95,
+    "pass": 30,
+    "fail": 65,
+    "seconds": 0.4,
+    "topError": "Error: Cannot use a pool after calling end on the pool"
+  },
+  {
+    "app": "run3",
+    "way": "bun-run",
+    "exit": 1,
+    "tests": 0,
+    "pass": 0,
+    "fail": 0,
+    "seconds": 0,
+    "topError": "error: Module not found 'test/**/*.test.js'"
+  },
+  {
+    "app": "run3",
+    "way": "bun-test",
+    "exit": 1,
+    "tests": 95,
+    "pass": 5,
+    "fail": 90,
+    "seconds": 0.2,
+    "topError": "error: Cannot use a pool after calling end on the pool"
+  },
+  {
+    "app": "run3",
+    "way": "bun-isolate",
+    "exit": 0,
+    "tests": 95,
+    "pass": 95,
+    "fail": 0,
+    "seconds": 1.9,
+    "topError": null
+  },
+  {
+    "app": "run3",
+    "way": "bun-isolate-no-env",
+    "exit": 0,
+    "tests": 95,
+    "pass": 95,
+    "fail": 0,
+    "seconds": 1.9,
     "topError": null
   }
 ]
